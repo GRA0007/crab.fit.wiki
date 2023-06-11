@@ -1,6 +1,6 @@
 This guide will take you through hosting your own instance of Crab Fit.
 
-Please note that because Crab Fit is licensed under the [GNU GPLv3](https://github.com/GRA0007/crab.fit/blob/main/LICENSE), if you decide to make your instance _public_, even for commercial use, you will need to publish the source code, including any modifications you have made, also licensed under GPLv3. Consult the license file for all restrictions.
+Please note that because Crab Fit is licensed under the [GNU GPLv3](https://github.com/GRA0007/crab.fit/blob/main/LICENSE). Ensure you consult the license file for all restrictions if you decide to use or modify the code.
 
 ## Choose Your Infrastructure
 
